@@ -1,0 +1,32 @@
+{
+  "name": "Rehab Bar & Grill",
+  "tagline": "Your favorite St. Louis spot for food, drinks, and fun",
+  "about": "Welcome to Rehab Bar & Grill, your friendly neighborhood haunt in the heart of St. Louis. We're all about good times, great food, and even better company. Whether you're catching the game, meeting up with friends, or just need a break, we've got you covered. Come on down and experience the laid-back vibe that makes us a true St. Louis original.",
+  "services": [
+    {
+      "name": "Classic American Grill",
+      "description": "Enjoy a delicious selection of burgers, sandwiches, and entrees, all made with fresh, quality ingredients. Perfect for any craving."
+    },
+    {
+      "name": "Full-Service Bar",
+      "description": "From local craft beers to classic cocktails, our bartenders are ready to serve up your favorite drinks. Cheers!"
+    },
+    {
+      "name": "Sports Bar Atmosphere",
+      "description": "Catch all your favorite games on our multiple screens. We're the perfect place to cheer on your STL teams."
+    }
+  ],
+  "phone": "",
+  "address": "",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#728035",
+    "accent": "#d97b9b"
+  },
+  "recommended_domain": "rehabbargrill.us",
+  "template": "bold"
+}
